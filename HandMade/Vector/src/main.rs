@@ -18,4 +18,5 @@ fn main() {
     let top = vec.pop().unwrap();
     println!("Top: {}", top);
 
+
 }
